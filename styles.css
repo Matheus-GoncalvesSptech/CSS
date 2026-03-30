@@ -3,4 +3,18 @@
 .container {
     font-family: Arial, sans-serif;
     padding: 20px;
+    background-color: green;
+    color: darkblue;
+}
+
+.cabecalho{
+    background-color: #f3d49b;
+    text-align: center;
+
+}
+
+.conteudo{
+    background-color: rgb(143, 127, 107);
+    color: darkorange;
+
 }
